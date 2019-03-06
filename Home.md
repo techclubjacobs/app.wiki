@@ -8,6 +8,6 @@ We are using style components to ensure consistent design across the app. These 
 
 # Important 
 
-- use pull requests!
+- use pull requests! https://github.com/TudorMaiereanu/pull-request-tutorial
 - never work on master
 - write tests!!
