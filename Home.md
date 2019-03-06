@@ -8,3 +8,4 @@ This web application is written in React.
 
 - use pull requests!
 - never work on master
+- write tests!!
