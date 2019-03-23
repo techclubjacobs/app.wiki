@@ -1,6 +1,41 @@
-We will have one SQL database for the entire app. 
+We will have one SQL database for the entire app.
 
-Here is an overview of all the different tables:
+The tables we are using are:
+
+```
++----------------------+
+| Tables_in_jacobsapp  |
++----------------------+
+| Chat                 |
+| Event                |
+| EventCategory        |
+| EventInvite          |
+| EventRequest         |
+| GroupRequest         |
+| Invite               |
+| InviteNotification   |
+| Location             |
+| Message              |
+| Notification         |
+| OneTimeEvent         |
+| Organizer            |
+| Product              |
+| ProductCategory      |
+| RecurringAttendance  |
+| RecurringEvent       |
+| RecurringSingleEvent |
+| Request              |
+| RequestNotification  |
+| SingularAttendance   |
+| User                 |
+| UserGroup            |
+| UserGroupInvite      |
+| UserGroupMembership  |
+| UserGroupOwner       |
++----------------------+
+``` 
+
+Here is an overview of these tables:
 
 ```
 mysql> describe Chat;
