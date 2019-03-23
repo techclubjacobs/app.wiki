@@ -2,7 +2,8 @@ We have a server-side application running which connects to the database. We acc
 
 ## API Endpoints
 
-Users:
+#### Users
+
 - `users` GET, POST
    - get list of all users
    - create a new user
@@ -29,7 +30,8 @@ Users:
 - `users/<uid>/chats` GET
    - get all chats with this user (seller of buyer)
 
-User groups:
+#### User groups
+
 - `usergroup` GET, POST
    - get list of all usergroups
    - create new usergroup
@@ -59,19 +61,23 @@ User groups:
 - `usergroup/<ugid>/requested/<uid>` DELETE
    - remove request to join usergroup
 
-ProductCategory:
+#### ProductCategory
+
 - `prodcats` GET
   - get all product categories
 
-EventCateogory:
+#### EventCateogory
+
 - `evcats` GET
   - get all event categories
 
-Location:
+#### Location
+
 - `locations` GET
   - get all locations
 
-Event: 
+#### Event
+
 - `events` GET, POST
    - get all events (filter by category, location, time)
    - create new event
@@ -92,7 +98,7 @@ Event:
    - get event organizers
    - add event organizer
 
-Product:
+#### Product
 
 - `products` GET, POST
   - get all products (filters)
@@ -105,12 +111,12 @@ Product:
   - get all chats regarding product
   - create new chat for product
 
-Chats:
+#### Chats
 
 - `chats/<cid>` GET
   - get specific chat
 
-To be done:
+#### To be done
 
 - messages (probably stored in NoSQL)
 - requests (?)
